@@ -1,0 +1,11 @@
+[workspace]
+members = ["crates/nwash-core", "crates/nwash-native", "crates/nwash-cli"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

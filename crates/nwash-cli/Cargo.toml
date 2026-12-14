@@ -1,0 +1,12 @@
+[package]
+name = "nwash-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "nwash"
+path = "src/main.rs"
+
+[dependencies]
+nwash-core = { path = "../nwash-core" }
+nwash-native = { path = "../nwash-native" }

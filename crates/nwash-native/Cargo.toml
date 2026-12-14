@@ -1,0 +1,7 @@
+[package]
+name = "nwash-native"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+nwash-core = { path = "../nwash-core" }
